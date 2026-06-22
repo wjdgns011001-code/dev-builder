@@ -1,0 +1,16 @@
+{
+  "confluence": {
+    "enabled": true,
+    "personalPageId": "46793012",
+    "spaceKey": "AIAgent",
+    "note": "산출물은 personalPageId 하위에 '프로젝트명' 페이지(디렉토리)를 만들고 그 아래 자식 페이지로 게시한다. 크리덴셜은 jira 스킬 설정(~/.config/w-skill/jira.json)을 재사용한다."
+  },
+  "jira": {
+    "enabled": true,
+    "site": "https://wisenut.atlassian.net",
+    "timing": "기능 명세서(2단계)를 완전히 확정한 뒤에 Jira 이슈를 생성한다 (사용자 결정).",
+    "writeNote": "기존 jira 스킬은 읽기 전용. 이슈를 '생성'하려면 쓰기 호출이 필요하므로 사용자에게 프로젝트 키/이슈 타입을 확인한 뒤 진행한다.",
+    "projectKey": null,
+    "defaultIssueType": "Task"
+  }
+}
